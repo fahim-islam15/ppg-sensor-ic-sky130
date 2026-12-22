@@ -1,0 +1,785 @@
+
+Magic 8.3 revision 701 - Compiled on Sat Nov 14 04:33:43 PM +06 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "../gen/export.tcl" from command line.
+Cell ppg_chip read from current working directory
+Cell pad_sig_15 read from current working directory
+Cell pad_sig_15_r1 read from current working directory
+Cell pad_sig_15_r3 read from current working directory
+Cell pad_sign_100_r1 read from current working directory
+Cell pad_vssa_100_r1 read from current working directory
+Scaled magic input cell pad_vssa_100_r1 geometry by factor of 2
+Cell pad_vdda_40_r1 read from current working directory
+Scaled magic input cell pad_vdda_40_r1 geometry by factor of 2
+Cell pad_sig_15_r2 read from current working directory
+Cell ppg_top read from current working directory
+Cell vref read from current working directory
+Cell vref_rv read from current working directory
+Cell vref_res read from current working directory
+Cell vref_prb read from current working directory
+Cell vref_pra read from current working directory
+Cell vref_cvl read from current working directory
+Scaled magic input cell vref_cvl geometry by factor of 2
+Cell vref_cvh read from current working directory
+Scaled magic input cell vref_cvh geometry by factor of 2
+Cell vref_cv read from current working directory
+Cell vref_cv3 read from current working directory
+Scaled magic input cell vref_cv3 geometry by factor of 2
+Cell stage2 read from current working directory
+Cell tg read from current working directory
+Cell tg_p read from current working directory
+Cell tg_n read from current working directory
+Cell stage2_z3 read from current working directory
+Cell stage2_z2 read from current working directory
+Cell stage2_z1 read from current working directory
+Cell stage2_z0 read from current working directory
+Cell stage2_cl read from current working directory
+Scaled magic input cell stage2_cl geometry by factor of 2
+Cell stage2_cin read from current working directory
+Scaled magic input cell stage2_cin geometry by factor of 2
+Cell stage2_cf3 read from current working directory
+Scaled magic input cell stage2_cf3 geometry by factor of 2
+Cell stage2_cf2 read from current working directory
+Scaled magic input cell stage2_cf2 geometry by factor of 2
+Cell stage2_cf1 read from current working directory
+Scaled magic input cell stage2_cf1 geometry by factor of 2
+Cell stage2_cf0 read from current working directory
+Scaled magic input cell stage2_cf0 geometry by factor of 2
+Cell pres read from current working directory
+Cell pres_mrp read from current working directory
+Cell pres_mrn read from current working directory
+Cell fcota read from current working directory
+Cell fcota_mt read from current working directory
+Cell fcota_mpc4 read from current working directory
+Cell fcota_mpc3 read from current working directory
+Cell fcota_mp4 read from current working directory
+Cell fcota_mp3 read from current working directory
+Cell fcota_mnc2 read from current working directory
+Cell fcota_mnc1 read from current working directory
+Cell fcota_mn2 read from current working directory
+Cell fcota_mn1 read from current working directory
+Cell fcota_mb9 read from current working directory
+Cell fcota_mb7 read from current working directory
+Cell fcota_mb6 read from current working directory
+Cell fcota_mb5 read from current working directory
+Cell fcota_mb4 read from current working directory
+Cell fcota_mb3 read from current working directory
+Cell fcota_mb2 read from current working directory
+Cell fcota_mb1 read from current working directory
+Cell fcota_m2 read from current working directory
+Cell fcota_m1 read from current working directory
+Cell stage1 read from current working directory
+Cell stage1_cl read from current working directory
+Scaled magic input cell stage1_cl geometry by factor of 2
+Cell stage1_cin read from current working directory
+Scaled magic input cell stage1_cin geometry by factor of 2
+Cell stage1_cf read from current working directory
+Scaled magic input cell stage1_cf geometry by factor of 2
+Cell prrep read from current working directory
+Cell prrep_sp read from current working directory
+Cell prrep_sn read from current working directory
+Cell prrep_rp read from current working directory
+Cell prrep_rn read from current working directory
+Cell prrep_res read from current working directory
+Cell prrep_rep read from current working directory
+Cell prrep_nrep read from current working directory
+Cell prrep_b3 read from current working directory
+Cell prrep_b2 read from current working directory
+Cell prrep_b1 read from current working directory
+Cell prrep_a9 read from current working directory
+Cell prrep_a8 read from current working directory
+Cell prrep_a7 read from current working directory
+Cell prrep_a6 read from current working directory
+Cell prrep_a5 read from current working directory
+Cell prrep_a4 read from current working directory
+Cell prrep_a3 read from current working directory
+Cell prrep_a2 read from current working directory
+Cell prrep_a1 read from current working directory
+Cell ppgbuf read from current working directory
+Cell ppgbuf_res read from current working directory
+Cell ppgbuf_cc read from current working directory
+Scaled magic input cell ppgbuf_cc geometry by factor of 2
+Cell ppgbuf_bt read from current working directory
+Cell ppgbuf_b6 read from current working directory
+Cell ppgbuf_b5 read from current working directory
+Cell ppgbuf_b4 read from current working directory
+Cell ppgbuf_b3 read from current working directory
+Cell ppgbuf_b2 read from current working directory
+Cell ppgbuf_b1 read from current working directory
+Cell photo read from current working directory
+Cell photo_s3 read from current working directory
+Cell photo_s2 read from current working directory
+Cell photo_s1 read from current working directory
+Cell photo_s0 read from current working directory
+Cell photo_res read from current working directory
+Cell photo_ch read from current working directory
+Scaled magic input cell photo_ch geometry by factor of 2
+Cell leddrv read from current working directory
+Cell leddrv_res read from current working directory
+Cell leddrv_rc read from current working directory
+Cell leddrv_oc_4 read from current working directory
+Cell leddrv_oc_3 read from current working directory
+Cell leddrv_oc_2 read from current working directory
+Cell leddrv_oc_1 read from current working directory
+Cell leddrv_oc read from current working directory
+Cell leddrv_o3_7 read from current working directory
+Cell leddrv_o3_6 read from current working directory
+Cell leddrv_o3_5 read from current working directory
+Cell leddrv_o3_4 read from current working directory
+Cell leddrv_o3_3 read from current working directory
+Cell leddrv_o3_2 read from current working directory
+Cell leddrv_o3_1 read from current working directory
+Cell leddrv_o3 read from current working directory
+Cell leddrv_o2_3 read from current working directory
+Cell leddrv_o2_2 read from current working directory
+Cell leddrv_o2_1 read from current working directory
+Cell leddrv_o2 read from current working directory
+Cell leddrv_o1_1 read from current working directory
+Cell leddrv_o1 read from current working directory
+Cell leddrv_o0 read from current working directory
+Cell leddrv_mpl2 read from current working directory
+Cell leddrv_mpl1 read from current working directory
+Cell leddrv_mlt read from current working directory
+Cell leddrv_mlr read from current working directory
+Cell leddrv_mld read from current working directory
+Cell leddrv_ml4 read from current working directory
+Cell leddrv_ml3 read from current working directory
+Cell leddrv_ml2 read from current working directory
+Cell leddrv_ml1 read from current working directory
+Cell leddrv_k3 read from current working directory
+Cell leddrv_k2 read from current working directory
+Cell leddrv_k1 read from current working directory
+Cell leddrv_k0 read from current working directory
+Cell leddrv_clc read from current working directory
+Scaled magic input cell leddrv_clc geometry by factor of 2
+Cell inv read from current working directory
+Cell inv_p read from current working directory
+Cell inv_n read from current working directory
+Cell comp read from current working directory
+Cell comp_mct read from current working directory
+Cell comp_mc4 read from current working directory
+Cell comp_mc3 read from current working directory
+Cell comp_mc2 read from current working directory
+Cell comp_mc1 read from current working directory
+Cell comp_i4p read from current working directory
+Cell comp_i4n read from current working directory
+Cell comp_i3p read from current working directory
+Cell comp_i3n read from current working directory
+Cell comp_i2p read from current working directory
+Cell comp_i2n read from current working directory
+Cell comp_i1p read from current working directory
+Cell comp_i1n read from current working directory
+Cell bias read from current working directory
+Cell bias_res read from current working directory
+Cell bias_ms3 read from current working directory
+Cell bias_ms2 read from current working directory
+Cell bias_ms1 read from current working directory
+Cell bias_mp2 read from current working directory
+Cell bias_mp1 read from current working directory
+Cell bias_mo2 read from current working directory
+Cell bias_mo1 read from current working directory
+Cell bias_mn2 read from current working directory
+Cell bias_mn1 read from current working directory
+Cell bias_mi2 read from current working directory
+Cell bias_mi1 read from current working directory
+Cell bias_md3 read from current working directory
+Cell bias_md2 read from current working directory
+Cell bias_md1 read from current working directory
+   Generating output for cell pad_sig_15
+   Generating output for cell pad_sig_15_r1
+   Generating output for cell pad_sig_15_r3
+   Generating output for cell pad_sign_100_r1
+   Generating output for cell pad_vssa_100_r1
+   Generating output for cell pad_vdda_40_r1
+   Generating output for cell pad_sig_15_r2
+   Generating output for cell vref_rv
+   Generating output for cell vref_res
+   Generating output for cell vref_prb
+   Generating output for cell vref_pra
+   Generating output for cell vref_cvl
+   Generating output for cell vref_cvh
+   Generating output for cell vref_cv
+   Generating output for cell vref_cv3
+   Generating output for cell vref
+   Generating output for cell tg_p
+   Generating output for cell tg_n
+   Generating output for cell tg
+   Generating output for cell stage2_z3
+   Generating output for cell stage2_z2
+   Generating output for cell stage2_z1
+   Generating output for cell stage2_z0
+   Generating output for cell stage2_cl
+   Generating output for cell stage2_cin
+   Generating output for cell stage2_cf3
+   Generating output for cell stage2_cf2
+   Generating output for cell stage2_cf1
+   Generating output for cell stage2_cf0
+   Generating output for cell pres_mrp
+   Generating output for cell pres_mrn
+   Generating output for cell pres
+   Generating output for cell fcota_mt
+   Generating output for cell fcota_mpc4
+   Generating output for cell fcota_mpc3
+   Generating output for cell fcota_mp4
+   Generating output for cell fcota_mp3
+   Generating output for cell fcota_mnc2
+   Generating output for cell fcota_mnc1
+   Generating output for cell fcota_mn2
+   Generating output for cell fcota_mn1
+   Generating output for cell fcota_mb9
+   Generating output for cell fcota_mb7
+   Generating output for cell fcota_mb6
+   Generating output for cell fcota_mb5
+   Generating output for cell fcota_mb4
+   Generating output for cell fcota_mb3
+   Generating output for cell fcota_mb2
+   Generating output for cell fcota_mb1
+   Generating output for cell fcota_m2
+   Generating output for cell fcota_m1
+   Generating output for cell fcota
+   Generating output for cell stage2
+   Generating output for cell stage1_cl
+   Generating output for cell stage1_cin
+   Generating output for cell stage1_cf
+   Generating output for cell stage1
+   Generating output for cell prrep_sp
+   Generating output for cell prrep_sn
+   Generating output for cell prrep_rp
+   Generating output for cell prrep_rn
+   Generating output for cell prrep_res
+   Generating output for cell prrep_rep
+   Generating output for cell prrep_nrep
+   Generating output for cell prrep_b3
+   Generating output for cell prrep_b2
+   Generating output for cell prrep_b1
+   Generating output for cell prrep_a9
+   Generating output for cell prrep_a8
+   Generating output for cell prrep_a7
+   Generating output for cell prrep_a6
+   Generating output for cell prrep_a5
+   Generating output for cell prrep_a4
+   Generating output for cell prrep_a3
+   Generating output for cell prrep_a2
+   Generating output for cell prrep_a1
+   Generating output for cell prrep
+   Generating output for cell ppgbuf_res
+   Generating output for cell ppgbuf_cc
+   Generating output for cell ppgbuf_bt
+   Generating output for cell ppgbuf_b6
+   Generating output for cell ppgbuf_b5
+   Generating output for cell ppgbuf_b4
+   Generating output for cell ppgbuf_b3
+   Generating output for cell ppgbuf_b2
+   Generating output for cell ppgbuf_b1
+   Generating output for cell ppgbuf
+   Generating output for cell photo_s3
+   Generating output for cell photo_s2
+   Generating output for cell photo_s1
+   Generating output for cell photo_s0
+   Generating output for cell photo_res
+   Generating output for cell photo_ch
+   Generating output for cell photo
+   Generating output for cell leddrv_res
+   Generating output for cell leddrv_rc
+   Generating output for cell leddrv_oc_4
+   Generating output for cell leddrv_oc_3
+   Generating output for cell leddrv_oc_2
+   Generating output for cell leddrv_oc_1
+   Generating output for cell leddrv_oc
+   Generating output for cell leddrv_o3_7
+   Generating output for cell leddrv_o3_6
+   Generating output for cell leddrv_o3_5
+   Generating output for cell leddrv_o3_4
+   Generating output for cell leddrv_o3_3
+   Generating output for cell leddrv_o3_2
+   Generating output for cell leddrv_o3_1
+   Generating output for cell leddrv_o3
+   Generating output for cell leddrv_o2_3
+   Generating output for cell leddrv_o2_2
+   Generating output for cell leddrv_o2_1
+   Generating output for cell leddrv_o2
+   Generating output for cell leddrv_o1_1
+   Generating output for cell leddrv_o1
+   Generating output for cell leddrv_o0
+   Generating output for cell leddrv_mpl2
+   Generating output for cell leddrv_mpl1
+   Generating output for cell leddrv_mlt
+   Generating output for cell leddrv_mlr
+   Generating output for cell leddrv_mld
+   Generating output for cell leddrv_ml4
+   Generating output for cell leddrv_ml3
+   Generating output for cell leddrv_ml2
+   Generating output for cell leddrv_ml1
+   Generating output for cell leddrv_k3
+   Generating output for cell leddrv_k2
+   Generating output for cell leddrv_k1
+   Generating output for cell leddrv_k0
+   Generating output for cell leddrv_clc
+   Generating output for cell leddrv
+   Generating output for cell inv_p
+   Generating output for cell inv_n
+   Generating output for cell inv
+   Generating output for cell comp_mct
+   Generating output for cell comp_mc4
+   Generating output for cell comp_mc3
+   Generating output for cell comp_mc2
+   Generating output for cell comp_mc1
+   Generating output for cell comp_i4p
+   Generating output for cell comp_i4n
+   Generating output for cell comp_i3p
+   Generating output for cell comp_i3n
+   Generating output for cell comp_i2p
+   Generating output for cell comp_i2n
+   Generating output for cell comp_i1p
+   Generating output for cell comp_i1n
+   Generating output for cell comp
+   Generating output for cell bias_res
+   Generating output for cell bias_ms3
+   Generating output for cell bias_ms2
+   Generating output for cell bias_ms1
+   Generating output for cell bias_mp2
+   Generating output for cell bias_mp1
+   Generating output for cell bias_mo2
+   Generating output for cell bias_mo1
+   Generating output for cell bias_mn2
+   Generating output for cell bias_mn1
+   Generating output for cell bias_mi2
+   Generating output for cell bias_mi1
+   Generating output for cell bias_md3
+   Generating output for cell bias_md2
+   Generating output for cell bias_md1
+   Generating output for cell bias
+   Generating output for cell ppg_top
+   Generating output for cell ppg_chip
+   Generating output for cell stage1_cl
+   Generating output for cell stage1_cin
+   Generating output for cell stage1_cf
+   Generating output for cell pres_mrp
+   Generating output for cell pres_mrn
+   Generating output for cell pres
+   Generating output for cell fcota_m2
+   Generating output for cell fcota_m1
+   Generating output for cell fcota_mb1
+   Generating output for cell fcota_mb2
+   Generating output for cell fcota_mb4
+   Generating output for cell fcota_mp3
+   Generating output for cell fcota_mpc3
+   Generating output for cell fcota_mt
+   Generating output for cell fcota_mp4
+   Generating output for cell fcota_mpc4
+   Generating output for cell fcota_mb3
+   Generating output for cell fcota_mb6
+   Generating output for cell fcota_mb7
+   Generating output for cell fcota_mn1
+   Generating output for cell fcota_mnc1
+   Generating output for cell fcota_mb5
+   Generating output for cell fcota_mb9
+   Generating output for cell fcota_mn2
+   Generating output for cell fcota_mnc2
+   Generating output for cell fcota
+   Generating output for cell stage1
+   Generating output for cell stage2_cin
+   Generating output for cell stage2_cl
+   Generating output for cell tg_p
+   Generating output for cell tg_n
+   Generating output for cell tg
+   Generating output for cell stage2_cf1
+   Generating output for cell stage2_cf0
+   Generating output for cell stage2_z3
+   Generating output for cell stage2_z2
+   Generating output for cell stage2_z1
+   Generating output for cell stage2_z0
+   Generating output for cell stage2_cf3
+   Generating output for cell stage2_cf2
+   Generating output for cell stage2
+   Generating output for cell ppgbuf_res
+   Generating output for cell ppgbuf_cc
+   Generating output for cell ppgbuf_bt
+   Generating output for cell ppgbuf_b6
+   Generating output for cell ppgbuf_b5
+   Generating output for cell ppgbuf_b4
+   Generating output for cell ppgbuf_b3
+   Generating output for cell ppgbuf_b2
+   Generating output for cell ppgbuf_b1
+   Generating output for cell ppgbuf
+   Generating output for cell bias_res
+   Generating output for cell bias_ms3
+   Generating output for cell bias_ms2
+   Generating output for cell bias_ms1
+   Generating output for cell bias_mp2
+   Generating output for cell bias_mp1
+   Generating output for cell bias_mo2
+   Generating output for cell bias_mo1
+   Generating output for cell bias_mn2
+   Generating output for cell bias_mn1
+   Generating output for cell bias_mi2
+   Generating output for cell bias_mi1
+   Generating output for cell bias_md3
+   Generating output for cell bias_md2
+   Generating output for cell bias_md1
+   Generating output for cell bias
+   Generating output for cell vref_rv
+   Generating output for cell vref_res
+   Generating output for cell vref_prb
+   Generating output for cell vref_pra
+   Generating output for cell vref_cvl
+   Generating output for cell vref_cvh
+   Generating output for cell vref_cv
+   Generating output for cell vref_cv3
+   Generating output for cell vref
+   Generating output for cell photo_s3
+   Generating output for cell photo_s2
+   Generating output for cell photo_s1
+   Generating output for cell photo_s0
+   Generating output for cell photo_res
+   Generating output for cell photo_ch
+   Generating output for cell photo
+   Generating output for cell inv_p
+   Generating output for cell inv_n
+   Generating output for cell inv
+   Generating output for cell comp_mct
+   Generating output for cell comp_mc4
+   Generating output for cell comp_mc3
+   Generating output for cell comp_mc2
+   Generating output for cell comp_mc1
+   Generating output for cell comp_i4p
+   Generating output for cell comp_i4n
+   Generating output for cell comp_i3p
+   Generating output for cell comp_i3n
+   Generating output for cell comp_i2p
+   Generating output for cell comp_i2n
+   Generating output for cell comp_i1p
+   Generating output for cell comp_i1n
+   Generating output for cell comp
+   Generating output for cell prrep_a4
+   Generating output for cell prrep_a1
+   Generating output for cell prrep_a8
+   Generating output for cell prrep_a5
+   Generating output for cell prrep_b2
+   Generating output for cell prrep_b1
+   Generating output for cell prrep_a2
+   Generating output for cell prrep_b3
+   Generating output for cell prrep_a9
+   Generating output for cell prrep_a7
+   Generating output for cell prrep_a6
+   Generating output for cell prrep_a3
+   Generating output for cell prrep_nrep
+   Generating output for cell prrep_rep
+   Generating output for cell prrep_rn
+   Generating output for cell prrep_rp
+   Generating output for cell prrep_sn
+   Generating output for cell prrep_sp
+   Generating output for cell prrep_res
+   Generating output for cell prrep
+   Generating output for cell leddrv_clc
+   Generating output for cell leddrv_mpl1
+   Generating output for cell leddrv_mpl2
+   Generating output for cell leddrv_mlr
+   Generating output for cell leddrv_res
+   Generating output for cell leddrv_mld
+   Generating output for cell leddrv_rc
+   Generating output for cell leddrv_oc
+   Generating output for cell leddrv_oc_1
+   Generating output for cell leddrv_oc_2
+   Generating output for cell leddrv_oc_3
+   Generating output for cell leddrv_oc_4
+   Generating output for cell leddrv_o3
+   Generating output for cell leddrv_o3_1
+   Generating output for cell leddrv_o3_2
+   Generating output for cell leddrv_o3_3
+   Generating output for cell leddrv_o3_5
+   Generating output for cell leddrv_o3_4
+   Generating output for cell leddrv_o3_6
+   Generating output for cell leddrv_o3_7
+   Generating output for cell leddrv_o2
+   Generating output for cell leddrv_o2_1
+   Generating output for cell leddrv_o2_2
+   Generating output for cell leddrv_o1_1
+   Generating output for cell leddrv_o2_3
+   Generating output for cell leddrv_o0
+   Generating output for cell leddrv_o1
+   Generating output for cell leddrv_ml1
+   Generating output for cell leddrv_mlt
+   Generating output for cell leddrv_k0
+   Generating output for cell leddrv_k1
+   Generating output for cell leddrv_k2
+   Generating output for cell leddrv_k3
+   Generating output for cell leddrv_ml2
+   Generating output for cell leddrv_ml3
+   Generating output for cell leddrv_ml4
+   Generating output for cell leddrv
+   Generating output for cell ppg_top
+2X downsampling forced by memory size requirements.
+Current: 65536 KB; Required for non-downsampled image: 452502 KB
+Use "plot parameter pnmmaxmem" to increase allocation.
+PNM image dimensions: 1600 x 1341
+0.820283% done
+1.566% done
+2.31171% done
+3.05742% done
+3.80313% done
+4.54884% done
+5.29456% done
+6.04027% done
+6.78598% done
+7.53169% done
+8.2774% done
+9.02312% done
+9.76883% done
+10.5145% done
+11.2603% done
+12.006% done
+12.7517% done
+13.4974% done
+14.2431% done
+14.9888% done
+15.7345% done
+16.4802% done
+17.226% done
+17.9717% done
+18.7174% done
+19.4631% done
+20.2088% done
+20.9545% done
+21.7002% done
+22.4459% done
+23.1916% done
+23.9374% done
+24.6831% done
+25.4288% done
+26.1745% done
+26.9202% done
+27.6659% done
+28.4116% done
+29.1573% done
+29.9031% done
+30.6488% done
+31.3945% done
+32.1402% done
+32.8859% done
+33.6316% done
+34.3773% done
+35.123% done
+35.8688% done
+36.6145% done
+37.3602% done
+38.1059% done
+38.8516% done
+39.5973% done
+40.343% done
+41.0887% done
+41.8345% done
+42.5802% done
+43.3259% done
+44.0716% done
+44.8173% done
+45.563% done
+46.3087% done
+47.0544% done
+47.8001% done
+48.5459% done
+49.2916% done
+50.0373% done
+50.783% done
+51.5287% done
+52.2744% done
+53.0201% done
+53.7658% done
+54.5116% done
+55.2573% done
+56.003% done
+56.7487% done
+57.4944% done
+58.2401% done
+58.9858% done
+59.7315% done
+60.4773% done
+61.223% done
+61.9687% done
+62.7144% done
+63.4601% done
+64.2058% done
+64.9515% done
+65.6972% done
+66.443% done
+67.1887% done
+67.9344% done
+68.6801% done
+69.4258% done
+70.1715% done
+70.9172% done
+71.6629% done
+72.4087% done
+73.1544% done
+73.9001% done
+74.6458% done
+75.3915% done
+76.1372% done
+76.8829% done
+77.6286% done
+78.3743% done
+79.1201% done
+79.8658% done
+80.6115% done
+81.3572% done
+82.1029% done
+82.8486% done
+83.5943% done
+84.34% done
+85.0858% done
+85.8315% done
+86.5772% done
+87.3229% done
+88.0686% done
+88.8143% done
+89.56% done
+90.3057% done
+91.0515% done
+91.7972% done
+92.5429% done
+93.2886% done
+94.0343% done
+94.78% done
+95.5257% done
+96.2714% done
+97.0172% done
+97.7629% done
+98.5086% done
+99.2543% done
+100% done
+1X downsampling forced by memory size requirements.
+Current: 65536 KB; Required for non-downsampled image: 188543 KB
+Use "plot parameter pnmmaxmem" to increase allocation.
+PNM image dimensions: 1600 x 1171
+0.939368% done
+1.79334% done
+2.64731% done
+3.50128% done
+4.35525% done
+5.20922% done
+6.06319% done
+6.91716% done
+7.77114% done
+8.62511% done
+9.47908% done
+10.333% done
+11.187% done
+12.041% done
+12.895% done
+13.7489% done
+14.6029% done
+15.4569% done
+16.3108% done
+17.1648% done
+18.0188% done
+18.8728% done
+19.7267% done
+20.5807% done
+21.4347% done
+22.2886% done
+23.1426% done
+23.9966% done
+24.8506% done
+25.7045% done
+26.5585% done
+27.4125% done
+28.2664% done
+29.1204% done
+29.9744% done
+30.8284% done
+31.6823% done
+32.5363% done
+33.3903% done
+34.2442% done
+35.0982% done
+35.9522% done
+36.8061% done
+37.6601% done
+38.5141% done
+39.3681% done
+40.222% done
+41.076% done
+41.93% done
+42.7839% done
+43.6379% done
+44.4919% done
+45.3459% done
+46.1998% done
+47.0538% done
+47.9078% done
+48.7617% done
+49.6157% done
+50.4697% done
+51.3237% done
+52.1776% done
+53.0316% done
+53.8856% done
+54.7395% done
+55.5935% done
+56.4475% done
+57.3015% done
+58.1554% done
+59.0094% done
+59.8634% done
+60.7173% done
+61.5713% done
+62.4253% done
+63.2792% done
+64.1332% done
+64.9872% done
+65.8412% done
+66.6951% done
+67.5491% done
+68.4031% done
+69.257% done
+70.111% done
+70.965% done
+71.819% done
+72.6729% done
+73.5269% done
+74.3809% done
+75.2348% done
+76.0888% done
+76.9428% done
+77.7968% done
+78.6507% done
+79.5047% done
+80.3587% done
+81.2126% done
+82.0666% done
+82.9206% done
+83.7746% done
+84.6285% done
+85.4825% done
+86.3365% done
+87.1904% done
+88.0444% done
+88.8984% done
+89.7523% done
+90.6063% done
+91.4603% done
+92.3143% done
+93.1682% done
+94.0222% done
+94.8762% done
+95.7301% done
+96.5841% done
+97.4381% done
+98.2921% done
+99.146% done
+100% done

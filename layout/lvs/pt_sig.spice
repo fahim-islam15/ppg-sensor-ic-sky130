@@ -1,0 +1,6 @@
+* NGSPICE file created from pt_sig.ext - technology: sky130A
+
+.subckt pt_sig
+X0 a_4000_18400# w_3700_18100# sky130_fd_pr__diode_pd2nw_05v5 perim=2.8e+07 area=2.4e+13
+X1 a_3780_20980# a_4000_18400# sky130_fd_pr__diode_pw2nd_05v5 perim=2.8e+07 area=2.4e+13
+.ends

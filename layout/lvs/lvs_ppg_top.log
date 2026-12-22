@@ -1,0 +1,52 @@
+devices after merging: reference 197, layout 197
+  cap_mim_m3_1           (10.0, 10.0)     ref   278  lay   278
+  nfet_01v8              (0.42, 0.15)     ref    33  lay    33
+  nfet_01v8              (0.42, 1.0)      ref     1  lay     1
+  nfet_01v8              (0.42, 100.0)    ref     1  lay     1
+  nfet_01v8              (0.42, 20.0)     ref     1  lay     1
+  nfet_01v8              (0.42, 4.0)      ref     1  lay     1
+  nfet_01v8              (1.0, 0.15)      ref     1  lay     1
+  nfet_01v8              (10.0, 0.15)     ref     4  lay     4
+  nfet_01v8              (10.0, 1.0)      ref     1  lay     1
+  nfet_01v8              (2.0, 4.0)       ref     2  lay     2
+  nfet_01v8              (2.0, 8.0)       ref     2  lay     2
+  nfet_01v8              (20.0, 20.0)     ref     1  lay     1
+  nfet_01v8              (4.0, 0.15)      ref     1  lay     1
+  nfet_01v8              (4.0, 1.0)       ref     3  lay     3
+  nfet_01v8              (4.0, 100.0)     ref    10  lay    10
+  nfet_01v8              (4.0, 2.0)       ref     6  lay     6
+  nfet_01v8              (4.0, 20.0)      ref     1  lay     1
+  nfet_01v8              (4.0, 8.0)       ref    83  lay    83
+  nfet_01v8              (4.0, 80.0)      ref     1  lay     1
+  nfet_01v8_lvt          (0.42, 100.0)    ref     6  lay     6
+  nfet_g5v0d10v5         (5.0, 0.5)       ref  1202  lay  1202
+  pfet_01v8              (0.42, 0.15)     ref    12  lay    12
+  pfet_01v8              (0.42, 100.0)    ref     1  lay     1
+  pfet_01v8              (0.42, 20.0)     ref     3  lay     3
+  pfet_01v8              (1.0, 0.15)      ref    12  lay    12
+  pfet_01v8              (1.0, 4.0)       ref     3  lay     3
+  pfet_01v8              (16.0, 0.5)      ref     1  lay     1
+  pfet_01v8              (2.0, 0.15)      ref     1  lay     1
+  pfet_01v8              (2.0, 4.0)       ref     2  lay     2
+  pfet_01v8              (20.0, 1.0)      ref     2  lay     2
+  pfet_01v8              (4.0, 1.0)       ref     2  lay     2
+  pfet_01v8              (4.0, 2.0)       ref     6  lay     6
+  pfet_01v8              (4.0, 8.0)       ref    32  lay    32
+  pfet_01v8              (8.0, 0.15)      ref     1  lay     1
+  pfet_01v8_lvt          (0.42, 100.0)    ref     7  lay     7
+  pfet_01v8_lvt          (1.0, 0.35)      ref     1  lay     1
+  pfet_01v8_lvt          (60.0, 3.0)      ref     4  lay     4
+  res_xhigh_po_0p35      (1.0,)           ref     1  lay     1
+  res_xhigh_po_0p35      (1.8,)           ref     1  lay     1
+  res_xhigh_po_0p35      (1435.0,)        ref     2  lay     2
+  res_xhigh_po_0p35      (158.0,)         ref     1  lay     1
+  res_xhigh_po_0p35      (17.5,)          ref     3  lay     3
+  res_xhigh_po_0p35      (175.0,)         ref     1  lay     1
+  res_xhigh_po_0p35      (3.9,)           ref     1  lay     1
+  res_xhigh_po_0p35      (5.2,)           ref     1  lay     1
+  res_xhigh_po_0p35      (58.3,)          ref     1  lay     1
+  res_xhigh_po_0p35      (8.2,)           ref     1  lay     1
+  res_xhigh_po_0p35      (8.8,)           ref     1  lay     1
+  res_xhigh_po_0p35      (99.2,)          ref     1  lay     1
+nets: reference 110, layout 110
+LVS RESULT: MATCH

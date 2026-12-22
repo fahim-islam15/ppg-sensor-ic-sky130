@@ -1,0 +1,500 @@
+** sch_path: /root/xs/ppg_top.sch
+.subckt ppg_top vdda vssa pt_e led_k beat ppg_out pd pulse rst rl0 rl1 rl2 rl3 g0 g1 g2 g3 en0 en1
++ en2 en3
+*.iopin vdda
+*.iopin vssa
+*.iopin pt_e
+*.iopin led_k
+*.iopin beat
+*.iopin ppg_out
+*.iopin pd
+*.iopin pulse
+*.iopin rst
+*.iopin rl0
+*.iopin rl1
+*.iopin rl2
+*.iopin rl3
+*.iopin g0
+*.iopin g1
+*.iopin g2
+*.iopin g3
+*.iopin en0
+*.iopin en1
+*.iopin en2
+*.iopin en3
+XBIAS pd n1 pb ib1 ib2 vdda vssa bias
+XVREF rstb vh vl vq v3 vm vdda vssa vref
+XPRR pb n1 rst rstb vgp vgn vm vdda vssa prrep
+XPH pt_e rl0 rl1 rl2 rl3 pulse pulseb pts vdda vssa photo
+XS1 pts vq ib1 vgp vgn s1o vdda vssa stage1
+XS2 s1o vq ib2 vgp vgn g0 g1 g2 g3 g0b g1b g2b g3b s2o vdda vssa stage2
+XCMP s2o vh vl n1 beat vdda vssa comp
+XBUF s2o n1 ppg_out vdda vssa ppgbuf
+XLED v3 pb en0 en1 en2 en3 en0b en1b en2b en3b led_k vdda vssa leddrv
+XIP pulse pulseb vdda vssa inv
+XIR rst rstb vdda vssa inv
+XIG0 g0 g0b vdda vssa inv
+XIG1 g1 g1b vdda vssa inv
+XIG2 g2 g2b vdda vssa inv
+XIG3 g3 g3b vdda vssa inv
+XIE0 en0 en0b vdda vssa inv
+XIE1 en1 en1b vdda vssa inv
+XIE2 en2 en2b vdda vssa inv
+XIE3 en3 en3b vdda vssa inv
+.ends
+
+* expanding   symbol:  bias.sym # of pins=7
+** sym_path: /root/xs/bias.sym
+** sch_path: /root/xs/bias.sch
+.subckt bias pd n1 pb ib1 ib2 vdd vss
+*.iopin vdd
+*.iopin vss
+*.iopin pd
+*.iopin n1
+*.iopin pb
+*.iopin ib1
+*.iopin ib2
+XMP2 pb pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMN2 pb n1 rs vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=4 m=4
+XRB vss rs vss sky130_fd_pr__res_xhigh_po_0p35 L=175.0 mult=1 m=1
+XMP1 n1 pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMN1 n1 n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMS3 st n1 vdd vdd sky130_fd_pr__pfet_01v8 L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMS2 st n1 vss vss sky130_fd_pr__nfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMS1 pb st n1 vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMI1 pdb pd vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XMI2 pdb pd vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMD1 pb pdb vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMD2 n1 pd vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMD3 st pd vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMO1 ib1 n1 vss vss sky130_fd_pr__nfet_01v8 L=80 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMO2 ib2 n1 vss vss sky130_fd_pr__nfet_01v8 L=20 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  vref.sym # of pins=8
+** sym_path: /root/xs/vref.sym
+** sch_path: /root/xs/vref.sch
+.subckt vref rstb vh vl vf v3 vm vdd vss
+*.iopin vdd
+*.iopin vss
+*.iopin vh
+*.iopin vl
+*.iopin vf
+*.iopin v3
+*.iopin rstb
+*.iopin vm
+XR1 vh vdd vss sky130_fd_pr__res_xhigh_po_0p35 L=157.5 mult=1 m=1
+XR2 vm vh vss sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1 m=1
+XR3 vl vm vss sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1 m=1
+XR4A v3 vl vss sky130_fd_pr__res_xhigh_po_0p35 L=99.172 mult=1 m=1
+XR4B vss v3 vss sky130_fd_pr__res_xhigh_po_0p35 L=58.328 mult=1 m=1
+XPRa pm pm vm vm sky130_fd_pr__pfet_01v8 L=4 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XPRb pm pm vf vm sky130_fd_pr__pfet_01v8 L=4 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XRV vf rstb vm vm sky130_fd_pr__pfet_01v8_lvt L=0.35 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
++ nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XCV vss vf vss vss sky130_fd_pr__nfet_01v8 L=20 W=20 nf=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nrd=0.0145
++ nrs=0.0145 sa=0 sb=0 sd=0 mult=1 m=1
+XCVH vh vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=5 m=5
+XCVL vl vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=5 m=5
+XCV3 v3 vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=5 m=5
+.ends
+
+
+* expanding   symbol:  prrep.sym # of pins=9
+** sym_path: /root/xs/prrep.sym
+** sch_path: /root/xs/prrep.sch
+.subckt prrep pb n1 rst rstb vgpm vgnm vm vdd vss
+*.iopin vgpm
+*.iopin vgnm
+*.iopin vm
+*.iopin pb
+*.iopin n1
+*.iopin vdd
+*.iopin vss
+*.iopin rst
+*.iopin rstb
+XA1 na pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XA2 na na vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=11 m=11
+XA4 pa pa vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=11 m=11
+XA3 pa na vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XA5 ns pa vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XA6 ns ns vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XREP vgp vgp vrs vrs sky130_fd_pr__pfet_01v8_lvt L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42
++ ps=1.42 nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=4 m=4
+XA7 vgp ns vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XA8 vrs pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XRSH vm vrs vss sky130_fd_pr__res_xhigh_po_0p35 L=1435.0 mult=1 m=1
+XA9 vm n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XB2 vm pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XRSN vrn vm vss sky130_fd_pr__res_xhigh_po_0p35 L=1435.0 mult=1 m=1
+XB3 vrn n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XB1 vgn pa vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XNREP vgn vgn vrn vss sky130_fd_pr__nfet_01v8_lvt L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42
++ ps=1.42 nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=4 m=4
+XSP vgp rst vgpm vgp sky130_fd_pr__pfet_01v8_lvt L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42
++ ps=1.42 nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XSN vgn rstb vgnm vss sky130_fd_pr__nfet_01v8 L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XRP vgpm rst vss vss sky130_fd_pr__nfet_01v8 L=20 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XRN vgnm rstb vdd vdd sky130_fd_pr__pfet_01v8 L=20 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  photo.sym # of pins=10
+** sym_path: /root/xs/photo.sym
+** sch_path: /root/xs/photo.sch
+.subckt photo pt_e rl0 rl1 rl2 rl3 pulse pulseb pts vdd vss
+*.iopin pt_e
+*.iopin pts
+*.iopin vdd
+*.iopin vss
+*.iopin rl0
+*.iopin rl1
+*.iopin rl2
+*.iopin rl3
+*.iopin pulse
+*.iopin pulseb
+XRESD pti pt_e vss sky130_fd_pr__res_xhigh_po_0p35 L=1.0 mult=1 m=1
+XRL0 r0 pti vss sky130_fd_pr__res_xhigh_po_0p35 L=1.75 mult=1 m=1
+XS0 r0 rl0 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58
++ nrd=0.029 nrs=0.029 sa=0 sb=0 sd=0 mult=1 m=1
+XRL1 r1 pti vss sky130_fd_pr__res_xhigh_po_0p35 L=3.85 mult=1 m=1
+XS1 r1 rl1 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58
++ nrd=0.029 nrs=0.029 sa=0 sb=0 sd=0 mult=1 m=1
+XRL2 r2 pti vss sky130_fd_pr__res_xhigh_po_0p35 L=8.225 mult=1 m=1
+XS2 r2 rl2 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58
++ nrd=0.029 nrs=0.029 sa=0 sb=0 sd=0 mult=1 m=1
+XRL3 r3 pti vss sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1 m=1
+XS3 r3 rl3 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58
++ nrd=0.029 nrs=0.029 sa=0 sb=0 sd=0 mult=1 m=1
+XCH pts vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=10 m=10
+XSH pti pts pulse pulseb vdd vss tg
+.ends
+
+
+* expanding   symbol:  stage1.sym # of pins=8
+** sym_path: /root/xs/stage1.sym
+** sch_path: /root/xs/stage1.sch
+.subckt stage1 in vq ib vgp vgn out vdd vss
+*.iopin in
+*.iopin out
+*.iopin vq
+*.iopin vdd
+*.iopin vss
+*.iopin ib
+*.iopin vgp
+*.iopin vgn
+XOTA x vq ib out vdd vss fcota
+XCIN x in sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=100 m=100
+XCL out vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=50 m=50
+XCF out x sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+XPR x out vgp vgn pres
+.ends
+
+
+* expanding   symbol:  stage2.sym # of pins=16
+** sym_path: /root/xs/stage2.sym
+** sch_path: /root/xs/stage2.sch
+.subckt stage2 in vq ib vgp vgn g0 g1 g2 g3 g0b g1b g2b g3b out vdd vss
+*.iopin in
+*.iopin out
+*.iopin vq
+*.iopin vdd
+*.iopin vss
+*.iopin ib
+*.iopin g0
+*.iopin g1
+*.iopin g2
+*.iopin g3
+*.iopin g0b
+*.iopin g1b
+*.iopin g2b
+*.iopin g3b
+*.iopin vgp
+*.iopin vgn
+XOTA x vq ib out vdd vss fcota
+XCIN x in sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=20 m=20
+XCL out vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=10 m=10
+XCF0 y0 x sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=10 m=10
+XT0 y0 out g0 g0b vdd vss tg
+XZ0 y0 g0b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XCF1 y1 x sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=4 m=4
+XT1 y1 out g1 g1b vdd vss tg
+XZ1 y1 g1b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XCF2 y2 x sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=2 m=2
+XT2 y2 out g2 g2b vdd vss tg
+XZ2 y2 g2b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XCF3 y3 x sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+XT3 y3 out g3 g3b vdd vss tg
+XZ3 y3 g3b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XPR x out vgp vgn pres
+.ends
+
+
+* expanding   symbol:  comp.sym # of pins=7
+** sym_path: /root/xs/comp.sym
+** sch_path: /root/xs/comp.sch
+.subckt comp sig vh vl n1 beat vdd vss
+*.iopin sig
+*.iopin vh
+*.iopin vl
+*.iopin beat
+*.iopin vdd
+*.iopin vss
+*.iopin n1
+XMC3 c1 c1 vdd vdd sky130_fd_pr__pfet_01v8 L=4 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XMC1 c1 ref ct vss sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMCT ct n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=2 m=2
+XMC4 c2 c1 vdd vdd sky130_fd_pr__pfet_01v8 L=4 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XMC2 c2 sig ct vss sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XI1P i1 c2 vdd vdd sky130_fd_pr__pfet_01v8 L=4 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XI1N i1 c2 vss vss sky130_fd_pr__nfet_01v8 L=4 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XI2P i2 i1 vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XI2N i2 i1 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XI3P i3 i2 vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XI3N i3 i2 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XI4P beat i3 vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58
++ nrd=0.0362 nrs=0.0362 sa=0 sb=0 sd=0 mult=1 m=1
+XI4N beat i3 vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
++ nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XTL vl ref i3 beat vdd vss tg
+XTH vh ref beat i3 vdd vss tg
+.ends
+
+
+* expanding   symbol:  ppgbuf.sym # of pins=5
+** sym_path: /root/xs/ppgbuf.sym
+** sch_path: /root/xs/ppgbuf.sch
+.subckt ppgbuf in n1 out vdd vss
+*.iopin in
+*.iopin out
+*.iopin vdd
+*.iopin vss
+*.iopin n1
+XB3 b1 b1 vdd vdd sky130_fd_pr__pfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XB1 b1 out bt vss sky130_fd_pr__nfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XBT bt n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=20 m=20
+XB4 b2 b1 vdd vdd sky130_fd_pr__pfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XB2 b2 in bt vss sky130_fd_pr__nfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XB5 out b2 vdd vdd sky130_fd_pr__pfet_01v8 L=0.5 W=16 nf=1 ad=4.64 as=4.64 pd=32.58 ps=32.58
++ nrd=0.0181 nrs=0.0181 sa=0 sb=0 sd=0 mult=1 m=1
+XB6 out n1 vss vss sky130_fd_pr__nfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=40 m=40
+XCC b2 cz sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=50 m=50
+XRZ out cz vss sky130_fd_pr__res_xhigh_po_0p35 L=8.75 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  leddrv.sym # of pins=13
+** sym_path: /root/xs/leddrv.sym
+** sch_path: /root/xs/leddrv.sch
+.subckt leddrv v3 pb en0 en1 en2 en3 en0b en1b en2b en3b ledk vdd vss
+*.iopin ledk
+*.iopin v3
+*.iopin vdd
+*.iopin vss
+*.iopin pb
+*.iopin en0
+*.iopin en1
+*.iopin en2
+*.iopin en3
+*.iopin en0b
+*.iopin en1b
+*.iopin en2b
+*.iopin en3b
+XMLT lt pb vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=2 m=2
+XML1 la v3 lt vdd sky130_fd_pr__pfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XML3 la la vss vss sky130_fd_pr__nfet_01v8 L=4 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XML2 lb ls lt vdd sky130_fd_pr__pfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XML4 lb la vss vss sky130_fd_pr__nfet_01v8 L=4 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XMPL1 ld ld vdd vdd sky130_fd_pr__pfet_01v8 L=1 W=20 nf=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nrd=0.0145
++ nrs=0.0145 sa=0 sb=0 sd=0 mult=1 m=1
+XMLR ld lb ls vss sky130_fd_pr__nfet_01v8 L=1 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58 nrd=0.029
++ nrs=0.029 sa=0 sb=0 sd=0 mult=1 m=1
+XRS vss ls vss sky130_fd_pr__res_xhigh_po_0p35 L=5.25 mult=1 m=1
+XMPL2 lg ld vdd vdd sky130_fd_pr__pfet_01v8 L=1 W=20 nf=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nrd=0.0145
++ nrs=0.0145 sa=0 sb=0 sd=0 mult=1 m=1
+XRC lg vdd dr vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=1 m=1
+XMLD dr lg vss vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=1 m=1
+XCLC lb vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=5 m=5
+XOC ledk vdd dk vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=300 m=300
+XO3 dk g3 vss vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=480 m=480
+XO2 dk g2 vss vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=240 m=240
+XO1 dk g1 vss vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=120 m=120
+XO0 dk g0 vss vss sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
++ nrd=0.058 nrs=0.058 sa=0 sb=0 sd=0 mult=60 m=60
+XG0 lg g0 en0 en0b vdd vss tg
+XK0 g0 en0b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XG1 lg g1 en1 en1b vdd vss tg
+XK1 g1 en1b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XG2 lg g2 en2 en2b vdd vss tg
+XK2 g2 en2b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XG3 lg g3 en3 en3b vdd vss tg
+XK3 g3 en3b vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  inv.sym # of pins=4
+** sym_path: /root/xs/inv.sym
+** sch_path: /root/xs/inv.sch
+.subckt inv a y vdd vss
+*.iopin y
+*.iopin a
+*.iopin vdd
+*.iopin vss
+XP y a vdd vdd sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29
++ nrs=0.29 sa=0 sb=0 sd=0 mult=1 m=1
+XN y a vss vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  tg.sym # of pins=6
+** sym_path: /root/xs/tg.sym
+** sch_path: /root/xs/tg.sch
+.subckt tg a b en enb vdd vss
+*.iopin a
+*.iopin b
+*.iopin en
+*.iopin enb
+*.iopin vdd
+*.iopin vss
+XN a en b vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XP a enb b vdd sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  fcota.sym # of pins=6
+** sym_path: /root/xs/fcota.sym
+** sch_path: /root/xs/fcota.sch
+.subckt fcota inn inp ib out vdd vss
+*.iopin inp
+*.iopin inn
+*.iopin out
+*.iopin vdd
+*.iopin vss
+*.iopin ib
+XMB1 ib ib vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMB2 nb ib vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMB3 nb nb vss vss sky130_fd_pr__nfet_01v8 L=100 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMB4 nc ib vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMB5 nc nc nc2 vss sky130_fd_pr__nfet_01v8 L=8 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145
++ nrs=0.145 sa=0 sb=0 sd=0 mult=1 m=1
+XMB6 nc2 nc2 vss vss sky130_fd_pr__nfet_01v8 L=100 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
++ nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMB9 pc pc vdd vdd sky130_fd_pr__pfet_01v8 L=20 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMB7 pc nb vss vss sky130_fd_pr__nfet_01v8 L=100 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMP3 p1 o1 vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMPC3 o1 pc p1 vdd sky130_fd_pr__pfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMNC1 o1 nc f1 vss sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMN1 f1 nb vss vss sky130_fd_pr__nfet_01v8 L=100 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMT tl ib vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XM1 f1 inp tl vdd sky130_fd_pr__pfet_01v8_lvt L=3 W=60 nf=1 ad=17.4 as=17.4 pd=120.58 ps=120.58
++ nrd=0.0048 nrs=0.0048 sa=0 sb=0 sd=0 mult=1 m=1
+XM2 f2 inn tl vdd sky130_fd_pr__pfet_01v8_lvt L=3 W=60 nf=1 ad=17.4 as=17.4 pd=120.58 ps=120.58
++ nrd=0.0048 nrs=0.0048 sa=0 sb=0 sd=0 mult=1 m=1
+XMP4 p2 o1 vdd vdd sky130_fd_pr__pfet_01v8 L=8 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMPC4 out pc p2 vdd sky130_fd_pr__pfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMNC2 out nc f2 vss sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+XMN2 f2 nb vss vss sky130_fd_pr__nfet_01v8 L=100 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725
++ nrs=0.0725 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  pres.sym # of pins=4
+** sym_path: /root/xs/pres.sym
+** sch_path: /root/xs/pres.sch
+.subckt pres a b vgp vgn
+*.iopin a
+*.iopin b
+*.iopin vgp
+*.iopin vgn
+XMRP a vgp b a sky130_fd_pr__pfet_01v8_lvt L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+XMRN a vgn b 0 sky130_fd_pr__nfet_01v8_lvt L=100 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
++ nrd=0.6905 nrs=0.6905 sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+.end

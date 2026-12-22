@@ -1,0 +1,351 @@
+
+Magic 8.3 revision 701 - Compiled on Sat Nov 14 04:33:43 PM +06 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "../gen/extract.tcl" from command line.
+Cell ppg_top read from current working directory
+Cell leddrv read from current working directory
+Cell leddrv_clc read from current working directory
+Scaled magic input cell leddrv_clc geometry by factor of 2
+Cell leddrv_mpl1 read from current working directory
+Cell leddrv_mpl2 read from current working directory
+Cell tg read from current working directory
+Cell tg_p read from current working directory
+Cell tg_n read from current working directory
+Cell leddrv_mlr read from current working directory
+Cell leddrv_res read from current working directory
+Cell leddrv_mld read from current working directory
+Cell leddrv_rc read from current working directory
+Cell leddrv_oc read from current working directory
+Cell leddrv_oc_1 read from current working directory
+Cell leddrv_oc_2 read from current working directory
+Cell leddrv_oc_3 read from current working directory
+Cell leddrv_oc_4 read from current working directory
+Cell leddrv_o3 read from current working directory
+Cell leddrv_o3_1 read from current working directory
+Cell leddrv_o3_3 read from current working directory
+Cell leddrv_o3_2 read from current working directory
+Cell leddrv_o3_4 read from current working directory
+Cell leddrv_o3_5 read from current working directory
+Cell leddrv_o3_7 read from current working directory
+Cell leddrv_o2 read from current working directory
+Cell leddrv_o3_6 read from current working directory
+Cell leddrv_o2_1 read from current working directory
+Cell leddrv_o2_2 read from current working directory
+Cell leddrv_o1_1 read from current working directory
+Cell leddrv_o2_3 read from current working directory
+Cell leddrv_o0 read from current working directory
+Cell leddrv_o1 read from current working directory
+Cell leddrv_ml1 read from current working directory
+Cell leddrv_mlt read from current working directory
+Cell leddrv_k0 read from current working directory
+Cell leddrv_k1 read from current working directory
+Cell leddrv_k2 read from current working directory
+Cell leddrv_k3 read from current working directory
+Cell leddrv_ml2 read from current working directory
+Cell leddrv_ml3 read from current working directory
+Cell leddrv_ml4 read from current working directory
+Cell stage1 read from current working directory
+Cell stage1_cl read from current working directory
+Scaled magic input cell stage1_cl geometry by factor of 2
+Cell stage1_cin read from current working directory
+Scaled magic input cell stage1_cin geometry by factor of 2
+Cell stage1_cf read from current working directory
+Scaled magic input cell stage1_cf geometry by factor of 2
+Cell pres read from current working directory
+Cell pres_mrp read from current working directory
+Cell pres_mrn read from current working directory
+Cell fcota read from current working directory
+Cell fcota_m2 read from current working directory
+Cell fcota_m1 read from current working directory
+Cell fcota_mb1 read from current working directory
+Cell fcota_mb2 read from current working directory
+Cell fcota_mb4 read from current working directory
+Cell fcota_mp3 read from current working directory
+Cell fcota_mpc3 read from current working directory
+Cell fcota_mt read from current working directory
+Cell fcota_mp4 read from current working directory
+Cell fcota_mpc4 read from current working directory
+Cell fcota_mb3 read from current working directory
+Cell fcota_mb6 read from current working directory
+Cell fcota_mb7 read from current working directory
+Cell fcota_mn1 read from current working directory
+Cell fcota_mnc1 read from current working directory
+Cell fcota_mb5 read from current working directory
+Cell fcota_mb9 read from current working directory
+Cell fcota_mn2 read from current working directory
+Cell fcota_mnc2 read from current working directory
+Cell stage2 read from current working directory
+Cell stage2_cin read from current working directory
+Scaled magic input cell stage2_cin geometry by factor of 2
+Cell stage2_cl read from current working directory
+Scaled magic input cell stage2_cl geometry by factor of 2
+Cell stage2_cf1 read from current working directory
+Scaled magic input cell stage2_cf1 geometry by factor of 2
+Cell stage2_cf0 read from current working directory
+Scaled magic input cell stage2_cf0 geometry by factor of 2
+Cell stage2_z3 read from current working directory
+Cell stage2_z2 read from current working directory
+Cell stage2_z1 read from current working directory
+Cell stage2_z0 read from current working directory
+Cell stage2_cf3 read from current working directory
+Scaled magic input cell stage2_cf3 geometry by factor of 2
+Cell stage2_cf2 read from current working directory
+Scaled magic input cell stage2_cf2 geometry by factor of 2
+Cell ppgbuf read from current working directory
+Cell ppgbuf_res read from current working directory
+Cell ppgbuf_cc read from current working directory
+Scaled magic input cell ppgbuf_cc geometry by factor of 2
+Cell ppgbuf_bt read from current working directory
+Cell ppgbuf_b6 read from current working directory
+Cell ppgbuf_b5 read from current working directory
+Cell ppgbuf_b4 read from current working directory
+Cell ppgbuf_b3 read from current working directory
+Cell ppgbuf_b2 read from current working directory
+Cell ppgbuf_b1 read from current working directory
+Cell bias read from current working directory
+Cell bias_res read from current working directory
+Cell bias_ms3 read from current working directory
+Cell bias_ms2 read from current working directory
+Cell bias_ms1 read from current working directory
+Cell bias_mp2 read from current working directory
+Cell bias_mp1 read from current working directory
+Cell bias_mo2 read from current working directory
+Cell bias_mo1 read from current working directory
+Cell bias_mn2 read from current working directory
+Cell bias_mn1 read from current working directory
+Cell bias_mi2 read from current working directory
+Cell bias_mi1 read from current working directory
+Cell bias_md3 read from current working directory
+Cell bias_md2 read from current working directory
+Cell bias_md1 read from current working directory
+Cell vref read from current working directory
+Cell vref_rv read from current working directory
+Cell vref_res read from current working directory
+Cell vref_prb read from current working directory
+Cell vref_pra read from current working directory
+Cell vref_cvl read from current working directory
+Scaled magic input cell vref_cvl geometry by factor of 2
+Cell vref_cvh read from current working directory
+Scaled magic input cell vref_cvh geometry by factor of 2
+Cell vref_cv read from current working directory
+Cell vref_cv3 read from current working directory
+Scaled magic input cell vref_cv3 geometry by factor of 2
+Cell photo read from current working directory
+Cell photo_s3 read from current working directory
+Cell photo_s2 read from current working directory
+Cell photo_s1 read from current working directory
+Cell photo_s0 read from current working directory
+Cell photo_res read from current working directory
+Cell photo_ch read from current working directory
+Scaled magic input cell photo_ch geometry by factor of 2
+Cell inv read from current working directory
+Cell inv_p read from current working directory
+Cell inv_n read from current working directory
+Cell comp read from current working directory
+Cell comp_mct read from current working directory
+Cell comp_mc4 read from current working directory
+Cell comp_mc3 read from current working directory
+Cell comp_mc2 read from current working directory
+Cell comp_mc1 read from current working directory
+Cell comp_i4p read from current working directory
+Cell comp_i4n read from current working directory
+Cell comp_i3p read from current working directory
+Cell comp_i3n read from current working directory
+Cell comp_i2p read from current working directory
+Cell comp_i2n read from current working directory
+Cell comp_i1p read from current working directory
+Cell comp_i1n read from current working directory
+Cell prrep read from current working directory
+Cell prrep_a4 read from current working directory
+Cell prrep_a1 read from current working directory
+Cell prrep_a8 read from current working directory
+Cell prrep_a5 read from current working directory
+Cell prrep_b2 read from current working directory
+Cell prrep_b1 read from current working directory
+Cell prrep_a2 read from current working directory
+Cell prrep_b3 read from current working directory
+Cell prrep_a9 read from current working directory
+Cell prrep_a7 read from current working directory
+Cell prrep_a6 read from current working directory
+Cell prrep_a3 read from current working directory
+Cell prrep_nrep read from current working directory
+Cell prrep_rep read from current working directory
+Cell prrep_rn read from current working directory
+Cell prrep_rp read from current working directory
+Cell prrep_sn read from current working directory
+Cell prrep_sp read from current working directory
+Cell prrep_res read from current working directory
+Extracting leddrv_clc into leddrv_clc.ext:
+Extracting leddrv_mpl1 into leddrv_mpl1.ext:
+Extracting leddrv_mpl2 into leddrv_mpl2.ext:
+Extracting tg_p into tg_p.ext:
+Extracting tg_n into tg_n.ext:
+Extracting tg into tg.ext:
+Extracting leddrv_mlr into leddrv_mlr.ext:
+Extracting leddrv_res into leddrv_res.ext:
+Extracting leddrv_mld into leddrv_mld.ext:
+Extracting leddrv_rc into leddrv_rc.ext:
+Extracting leddrv_oc into leddrv_oc.ext:
+Extracting leddrv_oc_1 into leddrv_oc_1.ext:
+Extracting leddrv_oc_2 into leddrv_oc_2.ext:
+Extracting leddrv_oc_3 into leddrv_oc_3.ext:
+Extracting leddrv_oc_4 into leddrv_oc_4.ext:
+Extracting leddrv_o3 into leddrv_o3.ext:
+Extracting leddrv_o3_1 into leddrv_o3_1.ext:
+Extracting leddrv_o3_3 into leddrv_o3_3.ext:
+Extracting leddrv_o3_2 into leddrv_o3_2.ext:
+Extracting leddrv_o3_4 into leddrv_o3_4.ext:
+Extracting leddrv_o3_5 into leddrv_o3_5.ext:
+Extracting leddrv_o3_7 into leddrv_o3_7.ext:
+Extracting leddrv_o2 into leddrv_o2.ext:
+Extracting leddrv_o3_6 into leddrv_o3_6.ext:
+Extracting leddrv_o2_1 into leddrv_o2_1.ext:
+Extracting leddrv_o2_2 into leddrv_o2_2.ext:
+Extracting leddrv_o1_1 into leddrv_o1_1.ext:
+Extracting leddrv_o2_3 into leddrv_o2_3.ext:
+Extracting leddrv_o0 into leddrv_o0.ext:
+Extracting leddrv_o1 into leddrv_o1.ext:
+Extracting leddrv_ml1 into leddrv_ml1.ext:
+Extracting leddrv_mlt into leddrv_mlt.ext:
+Extracting leddrv_k0 into leddrv_k0.ext:
+Extracting leddrv_k1 into leddrv_k1.ext:
+Extracting leddrv_k2 into leddrv_k2.ext:
+Extracting leddrv_k3 into leddrv_k3.ext:
+Extracting leddrv_ml2 into leddrv_ml2.ext:
+Extracting leddrv_ml3 into leddrv_ml3.ext:
+Extracting leddrv_ml4 into leddrv_ml4.ext:
+Extracting leddrv into leddrv.ext:
+Extracting stage1_cl into stage1_cl.ext:
+Extracting stage1_cin into stage1_cin.ext:
+Extracting stage1_cf into stage1_cf.ext:
+Extracting pres_mrp into pres_mrp.ext:
+Extracting pres_mrn into pres_mrn.ext:
+Extracting pres into pres.ext:
+Extracting fcota_m2 into fcota_m2.ext:
+Extracting fcota_m1 into fcota_m1.ext:
+Extracting fcota_mb1 into fcota_mb1.ext:
+Extracting fcota_mb2 into fcota_mb2.ext:
+Extracting fcota_mb4 into fcota_mb4.ext:
+Extracting fcota_mp3 into fcota_mp3.ext:
+Extracting fcota_mpc3 into fcota_mpc3.ext:
+Extracting fcota_mt into fcota_mt.ext:
+Extracting fcota_mp4 into fcota_mp4.ext:
+Extracting fcota_mpc4 into fcota_mpc4.ext:
+Extracting fcota_mb3 into fcota_mb3.ext:
+Extracting fcota_mb6 into fcota_mb6.ext:
+Extracting fcota_mb7 into fcota_mb7.ext:
+Extracting fcota_mn1 into fcota_mn1.ext:
+Extracting fcota_mnc1 into fcota_mnc1.ext:
+Extracting fcota_mb5 into fcota_mb5.ext:
+Extracting fcota_mb9 into fcota_mb9.ext:
+Extracting fcota_mn2 into fcota_mn2.ext:
+Extracting fcota_mnc2 into fcota_mnc2.ext:
+Extracting fcota into fcota.ext:
+Extracting stage1 into stage1.ext:
+Extracting stage2_cin into stage2_cin.ext:
+Extracting stage2_cl into stage2_cl.ext:
+Extracting stage2_cf1 into stage2_cf1.ext:
+Extracting stage2_cf0 into stage2_cf0.ext:
+Extracting stage2_z3 into stage2_z3.ext:
+Extracting stage2_z2 into stage2_z2.ext:
+Extracting stage2_z1 into stage2_z1.ext:
+Extracting stage2_z0 into stage2_z0.ext:
+Extracting stage2_cf3 into stage2_cf3.ext:
+Extracting stage2_cf2 into stage2_cf2.ext:
+Extracting stage2 into stage2.ext:
+Extracting ppgbuf_res into ppgbuf_res.ext:
+Extracting ppgbuf_cc into ppgbuf_cc.ext:
+Extracting ppgbuf_bt into ppgbuf_bt.ext:
+Extracting ppgbuf_b6 into ppgbuf_b6.ext:
+Extracting ppgbuf_b5 into ppgbuf_b5.ext:
+Extracting ppgbuf_b4 into ppgbuf_b4.ext:
+Extracting ppgbuf_b3 into ppgbuf_b3.ext:
+Extracting ppgbuf_b2 into ppgbuf_b2.ext:
+Extracting ppgbuf_b1 into ppgbuf_b1.ext:
+Extracting ppgbuf into ppgbuf.ext:
+Extracting bias_res into bias_res.ext:
+Extracting bias_ms3 into bias_ms3.ext:
+Extracting bias_ms2 into bias_ms2.ext:
+Extracting bias_ms1 into bias_ms1.ext:
+Extracting bias_mp2 into bias_mp2.ext:
+Extracting bias_mp1 into bias_mp1.ext:
+Extracting bias_mo2 into bias_mo2.ext:
+Extracting bias_mo1 into bias_mo1.ext:
+Extracting bias_mn2 into bias_mn2.ext:
+Extracting bias_mn1 into bias_mn1.ext:
+Extracting bias_mi2 into bias_mi2.ext:
+Extracting bias_mi1 into bias_mi1.ext:
+Extracting bias_md3 into bias_md3.ext:
+Extracting bias_md2 into bias_md2.ext:
+Extracting bias_md1 into bias_md1.ext:
+Extracting bias into bias.ext:
+Extracting vref_rv into vref_rv.ext:
+Extracting vref_res into vref_res.ext:
+Extracting vref_prb into vref_prb.ext:
+Extracting vref_pra into vref_pra.ext:
+Extracting vref_cvl into vref_cvl.ext:
+Extracting vref_cvh into vref_cvh.ext:
+Extracting vref_cv into vref_cv.ext:
+Extracting vref_cv3 into vref_cv3.ext:
+Extracting vref into vref.ext:
+Extracting photo_s3 into photo_s3.ext:
+Extracting photo_s2 into photo_s2.ext:
+Extracting photo_s1 into photo_s1.ext:
+Extracting photo_s0 into photo_s0.ext:
+Extracting photo_res into photo_res.ext:
+Extracting photo_ch into photo_ch.ext:
+Extracting photo into photo.ext:
+Extracting inv_p into inv_p.ext:
+Extracting inv_n into inv_n.ext:
+Extracting inv into inv.ext:
+Extracting comp_mct into comp_mct.ext:
+Extracting comp_mc4 into comp_mc4.ext:
+Extracting comp_mc3 into comp_mc3.ext:
+Extracting comp_mc2 into comp_mc2.ext:
+Extracting comp_mc1 into comp_mc1.ext:
+Extracting comp_i4p into comp_i4p.ext:
+Extracting comp_i4n into comp_i4n.ext:
+Extracting comp_i3p into comp_i3p.ext:
+Extracting comp_i3n into comp_i3n.ext:
+Extracting comp_i2p into comp_i2p.ext:
+Extracting comp_i2n into comp_i2n.ext:
+Extracting comp_i1p into comp_i1p.ext:
+Extracting comp_i1n into comp_i1n.ext:
+Extracting comp into comp.ext:
+Extracting prrep_a4 into prrep_a4.ext:
+Extracting prrep_a1 into prrep_a1.ext:
+Extracting prrep_a8 into prrep_a8.ext:
+Extracting prrep_a5 into prrep_a5.ext:
+Extracting prrep_b2 into prrep_b2.ext:
+Extracting prrep_b1 into prrep_b1.ext:
+Extracting prrep_a2 into prrep_a2.ext:
+Extracting prrep_b3 into prrep_b3.ext:
+Extracting prrep_a9 into prrep_a9.ext:
+Extracting prrep_a7 into prrep_a7.ext:
+Extracting prrep_a6 into prrep_a6.ext:
+Extracting prrep_a3 into prrep_a3.ext:
+Extracting prrep_nrep into prrep_nrep.ext:
+Extracting prrep_rep into prrep_rep.ext:
+Extracting prrep_rn into prrep_rn.ext:
+Extracting prrep_rp into prrep_rp.ext:
+Extracting prrep_sn into prrep_sn.ext:
+Extracting prrep_sp into prrep_sp.ext:
+Extracting prrep_res into prrep_res.ext:
+Extracting prrep into prrep.ext:
+Extracting ppg_top into ppg_top.ext:
+exttospice finished.

@@ -1,0 +1,196 @@
+Use openwrapper to create a new GUI-based layout window
+Use closewrapper to remove a new GUI-based layout window
+
+Magic 8.3 revision 701 - Compiled on Sat Nov 14 04:33:43 PM +06 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using TrueColor, VisualID 0x23 depth 24
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+New windows will not have a title caption.
+New windows will not have scroll bars.
+New windows will not have a border.
+Handling file entry open.tcl extension .tcl
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: ppg_chip
+Reading "pad_sig_15".
+Reading "pad_sig_15_r1".
+Reading "pad_sig_15_r3".
+Reading "pad_sign_100_r1".
+Reading "pad_vssa_100_r1".
+Reading "pad_vdda_40_r1".
+Reading "pad_sig_15_r2".
+Reading "vref_rv".
+Reading "vref_res".
+Reading "vref_prb".
+Reading "vref_pra".
+Reading "vref_cvl".
+Reading "vref_cvh".
+Reading "vref_cv".
+Reading "vref_cv3".
+Reading "vref".
+Reading "tg_p".
+Reading "tg_n".
+Reading "tg".
+Reading "stage2_z3".
+Reading "stage2_z2".
+Reading "stage2_z1".
+Reading "stage2_z0".
+Reading "stage2_cl".
+Reading "stage2_cin".
+Reading "stage2_cf3".
+Reading "stage2_cf2".
+Reading "stage2_cf1".
+Reading "stage2_cf0".
+Reading "pres_mrp".
+Reading "pres_mrn".
+Reading "pres".
+Reading "fcota_mt".
+Reading "fcota_mpc4".
+Reading "fcota_mpc3".
+Reading "fcota_mp4".
+Reading "fcota_mp3".
+Reading "fcota_mnc2".
+Reading "fcota_mnc1".
+Reading "fcota_mn2".
+Reading "fcota_mn1".
+Reading "fcota_mb9".
+Reading "fcota_mb7".
+Reading "fcota_mb6".
+Reading "fcota_mb5".
+Reading "fcota_mb4".
+Reading "fcota_mb3".
+Reading "fcota_mb2".
+Reading "fcota_mb1".
+Reading "fcota_m2".
+Reading "fcota_m1".
+Reading "fcota".
+Reading "stage2".
+Reading "stage1_cl".
+Reading "stage1_cin".
+Reading "stage1_cf".
+Reading "stage1".
+Reading "prrep_sp".
+Reading "prrep_sn".
+Reading "prrep_rp".
+Reading "prrep_rn".
+Reading "prrep_res".
+Reading "prrep_rep".
+Reading "prrep_nrep".
+Reading "prrep_b3".
+Reading "prrep_b2".
+Reading "prrep_b1".
+Reading "prrep_a9".
+Reading "prrep_a8".
+Reading "prrep_a7".
+Reading "prrep_a6".
+Reading "prrep_a5".
+Reading "prrep_a4".
+Reading "prrep_a3".
+Reading "prrep_a2".
+Reading "prrep_a1".
+Reading "prrep".
+Reading "ppgbuf_res".
+Reading "ppgbuf_cc".
+Reading "ppgbuf_bt".
+Reading "ppgbuf_b6".
+Reading "ppgbuf_b5".
+Reading "ppgbuf_b4".
+Reading "ppgbuf_b3".
+Reading "ppgbuf_b2".
+Reading "ppgbuf_b1".
+Reading "ppgbuf".
+Reading "photo_s3".
+Reading "photo_s2".
+Reading "photo_s1".
+Reading "photo_s0".
+Reading "photo_res".
+Reading "photo_ch".
+Reading "photo".
+Reading "leddrv_res".
+Reading "leddrv_rc".
+Reading "leddrv_oc_4".
+Reading "leddrv_oc_3".
+Reading "leddrv_oc_2".
+Reading "leddrv_oc_1".
+Reading "leddrv_oc".
+Reading "leddrv_o3_7".
+Reading "leddrv_o3_6".
+Reading "leddrv_o3_5".
+Reading "leddrv_o3_4".
+Reading "leddrv_o3_3".
+Reading "leddrv_o3_2".
+Reading "leddrv_o3_1".
+Reading "leddrv_o3".
+Reading "leddrv_o2_3".
+Reading "leddrv_o2_2".
+Reading "leddrv_o2_1".
+Reading "leddrv_o2".
+Reading "leddrv_o1_1".
+Reading "leddrv_o1".
+Reading "leddrv_o0".
+Reading "leddrv_mpl2".
+Reading "leddrv_mpl1".
+Reading "leddrv_mlt".
+Reading "leddrv_mlr".
+Reading "leddrv_mld".
+Reading "leddrv_ml4".
+Reading "leddrv_ml3".
+Reading "leddrv_ml2".
+Reading "leddrv_ml1".
+Reading "leddrv_k3".
+Reading "leddrv_k2".
+Reading "leddrv_k1".
+Reading "leddrv_k0".
+Reading "leddrv_clc".
+Reading "leddrv".
+Reading "inv_p".
+Reading "inv_n".
+Reading "inv".
+Reading "comp_mct".
+Reading "comp_mc4".
+Reading "comp_mc3".
+Reading "comp_mc2".
+Reading "comp_mc1".
+Reading "comp_i4p".
+Reading "comp_i4n".
+Reading "comp_i3p".
+Reading "comp_i3n".
+Reading "comp_i2p".
+Reading "comp_i2n".
+Reading "comp_i1p".
+Reading "comp_i1n".
+Reading "comp".
+Reading "bias_res".
+Reading "bias_ms3".
+Reading "bias_ms2".
+Reading "bias_ms1".
+Reading "bias_mp2".
+Reading "bias_mp1".
+Reading "bias_mo2".
+Reading "bias_mo1".
+Reading "bias_mn2".
+Reading "bias_mn1".
+Reading "bias_mi2".
+Reading "bias_mi1".
+Reading "bias_md3".
+Reading "bias_md2".
+Reading "bias_md1".
+Reading "bias".
+Reading "ppg_top".
+Reading "ppg_chip".
+Using technology "sky130A", version 1.0.588-41-g7ff1394
+Loading DRC CIF style.
+Created database crash recovery file /tmp/MAG11200.ltl7Vc
