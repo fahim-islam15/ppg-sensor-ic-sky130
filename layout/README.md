@@ -13,7 +13,7 @@ Generated layout of the PPG sensor IC from `../simulation/ppg_top.spice`.
     scripts/flow.sh ppg_top     # core or any block only (e.g. scripts/flow.sh fcota)
 
 Open: `cd magic && magic ppg_chip`. The `.magicrc` in that folder loads sky130A and finds every block folder. Set `PDK_ROOT` if the PDK is not in `/usr/local/share/pdk`.
-GDS: `gds/ppg_chip.gds`, `gds/ppg_top.gds`. The `.oas` files in `oasis/` are the same layouts, compressed.
+GDS: `gds/ppg_chip.gds`, `gds/ppg_top.gds`. The `.oas` files in `oasis/` have the same geometry, compressed, plus text labels for the browser viewers (`scripts/make_oasis.py`).
 
 ## How it is built (scripts/)
 
