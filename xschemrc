@@ -1,1 +1,6 @@
-source /usr/local/share/pdk/sky130B/libs.tech/xschem/xschemrc
+# PDK location: set PDK_ROOT in your shell if it is not /usr/local/share/pdk
+if {![info exists env(PDK_ROOT)] || $env(PDK_ROOT) eq {}} {
+  set env(PDK_ROOT) /usr/local/share/pdk
+}
+set env(PDK) sky130A
+source $env(PDK_ROOT)/$env(PDK)/libs.tech/xschem/xschemrc
