@@ -37,7 +37,13 @@ Details are in [layout/README.md](layout/README.md).
 
 ![Floorplan](floorplan/ppg_chip_floorplan.png)
 
-[ppg_chip_floorplan.xlsm](floorplan/ppg_chip_floorplan.xlsm) is the interactive Excel version: click a block to find it in the block list. It needs macros enabled. The image is drawn from that workbook by `floorplan/draw_floorplan.py`.
+[ppg_chip_floorplan.xlsm](floorplan/ppg_chip_floorplan.xlsm) is the interactive Excel version: click a block to find it in the block list. It needs macros enabled. The images are drawn from that workbook by the scripts in `floorplan/`.
+
+### Detailed view
+
+Every block and cell, with cell names. The [SVG version](floorplan/ppg_chip_floorplan_detail.svg) stays sharp when you zoom in.
+
+![Detailed floorplan](floorplan/ppg_chip_floorplan_detail.png)
 
 ## Top level
 
@@ -128,7 +134,7 @@ layout/
   oasis/               same layouts as compact OASIS, used by the browser viewers
   scripts/             layout generator, DRC, extraction and LVS scripts
   verification/        logs/ and netlists/
-floorplan/             floorplan image, Excel workbook, drawing script
+floorplan/             floorplan images, Excel workbook, drawing scripts
 docs/                  schematics PDF and images
 ```
 
