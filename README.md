@@ -2,7 +2,16 @@
 
 Analog front end for a photoplethysmography (PPG) heartbeat sensor, designed at transistor level on the SkyWater 130 nm process. The LED and phototransistor are off-chip. The chip drives the LED, amplifies the pulse signal and outputs a digital beat.
 
-![Chip layout](png/layout_chip.png)
+![Chip layout](docs/images/layout/ppg_chip_layout.png)
+
+## View the chip in your browser
+
+Opens in the Tiny Tapeout viewers, nothing to install.
+
+| Cell | 3D view | Explore |
+|---|---|---|
+| `ppg_chip` (with pads) | [3D viewer](https://gds-viewer.tinytapeout.com/?pdk=sky130A&model=https://raw.githubusercontent.com/fahim-islam15/ppg-sensor-ic-sky130/main/layout/oasis/ppg_chip.oas) | [GDS Explorer](https://gds-explorer.tinytapeout.com/viewer?file=https://raw.githubusercontent.com/fahim-islam15/ppg-sensor-ic-sky130/main/layout/oasis/ppg_chip.oas&pdk=sky130A) |
+| `ppg_top` (core only) | [3D viewer](https://gds-viewer.tinytapeout.com/?pdk=sky130A&model=https://raw.githubusercontent.com/fahim-islam15/ppg-sensor-ic-sky130/main/layout/oasis/ppg_top.oas) | [GDS Explorer](https://gds-explorer.tinytapeout.com/viewer?file=https://raw.githubusercontent.com/fahim-islam15/ppg-sensor-ic-sky130/main/layout/oasis/ppg_top.oas&pdk=sky130A) |
 
 ## Status
 
@@ -10,7 +19,7 @@ Analog front end for a photoplethysmography (PPG) heartbeat sensor, designed at 
 |---|---|
 | Transient simulation, 72 BPM input (pre-layout, tt) | reads 71.9 BPM |
 | DRC, Magic `drc(full)` | 0 errors on `ppg_top` and `ppg_chip` |
-| LVS, custom Python checker (`layout/gen/lvs.py`) | match on `ppg_top` and `ppg_chip` |
+| LVS, custom Python checker (`layout/scripts/lvs.py`) | match on `ppg_top` and `ppg_chip` |
 | Core size (`ppg_top`) | about 787 x 583 um |
 | Chip size with pads (`ppg_chip`) | 1240 x 1040 um |
 
@@ -24,28 +33,34 @@ Not tapeout-ready. Still to do:
 
 Details are in [layout/README.md](layout/README.md).
 
+## Floorplan
+
+![Floorplan](floorplan/ppg_chip_floorplan.png)
+
+[ppg_chip_floorplan.xlsm](floorplan/ppg_chip_floorplan.xlsm) is the interactive Excel version: click a block to find it in the block list. It needs macros enabled. The image is drawn from that workbook by `floorplan/draw_floorplan.py`.
+
 ## Top level
 
-![Top-level schematic](png/ppg_top.png)
+![Top-level schematic](docs/images/schematics/ppg_top.png)
 
 Signal path: `photo` -> `stage1` -> `stage2` -> `comp` (BEAT) and `ppgbuf` (PPG_OUT).
 
 | Block | Function | Schematic |
 |---|---|---|
-| `bias` | 50 nA PTAT beta-multiplier, start-up, power-down, OTA bias | [view](png/bias.png) |
-| `vref` | Reference ladder and filtered common-mode voltage | [view](png/vref.png) |
-| `prrep` | Replica bias for the pseudo-resistors | [view](png/prrep.png) |
-| `pres` | Complementary pseudo-resistor (LVT PMOS + LVT NMOS) | [view](png/pres.png) |
-| `photo` | Phototransistor input: load resistor bank and sample/hold gate | [view](png/photo.png) |
-| `fcota` | Folded-cascode OTA, used in both gain stages | [view](png/fcota.png) |
-| `stage1` | 40 dB capacitive-feedback LNA | [view](png/stage1.png) |
-| `stage2` | Programmable gain amplifier: 2x, 5x, 10x, 20x | [view](png/stage2.png) |
-| `comp` | Beat comparator with +/-90 mV hysteresis | [view](png/comp.png) |
-| `ppgbuf` | PPG_OUT buffer | [view](png/ppgbuf.png) |
-| `leddrv` | 4-bit LED current sink, 0.6 mA steps | [view](png/leddrv.png) |
-| `tg`, `inv` | Transmission gate, inverter | [tg](png/tg.png), [inv](png/inv.png) |
+| `bias` | 50 nA PTAT beta-multiplier, start-up, power-down, OTA bias | [view](docs/images/schematics/bias.png) |
+| `vref` | Reference ladder and filtered common-mode voltage | [view](docs/images/schematics/vref.png) |
+| `prrep` | Replica bias for the pseudo-resistors | [view](docs/images/schematics/prrep.png) |
+| `pres` | Complementary pseudo-resistor (LVT PMOS + LVT NMOS) | [view](docs/images/schematics/pres.png) |
+| `photo` | Phototransistor input: load resistor bank and sample/hold gate | [view](docs/images/schematics/photo.png) |
+| `fcota` | Folded-cascode OTA, used in both gain stages | [view](docs/images/schematics/fcota.png) |
+| `stage1` | 40 dB capacitive-feedback LNA | [view](docs/images/schematics/stage1.png) |
+| `stage2` | Programmable gain amplifier: 2x, 5x, 10x, 20x | [view](docs/images/schematics/stage2.png) |
+| `comp` | Beat comparator with +/-90 mV hysteresis | [view](docs/images/schematics/comp.png) |
+| `ppgbuf` | PPG_OUT buffer | [view](docs/images/schematics/ppgbuf.png) |
+| `leddrv` | 4-bit LED current sink, 0.6 mA steps | [view](docs/images/schematics/leddrv.png) |
+| `tg`, `inv` | Transmission gate, inverter | [tg](docs/images/schematics/tg.png), [inv](docs/images/schematics/inv.png) |
 
-All schematics are also in [PPG_IC_schematics.pdf](PPG_IC_schematics.pdf).
+All schematics are also in [PPG_IC_schematics.pdf](docs/PPG_IC_schematics.pdf).
 
 ## Pins
 
@@ -65,9 +80,10 @@ All schematics are also in [PPG_IC_schematics.pdf](PPG_IC_schematics.pdf).
 
 ## Open the schematics
 
-Needs xschem and the sky130A PDK. The default PDK location is `/usr/local/share/pdk`. Set `PDK_ROOT` if yours is elsewhere.
+Needs xschem and the sky130A PDK. The default PDK location is `/usr/local/share/pdk`. Set `PDK_ROOT` if yours is elsewhere. Start xschem from `schematics/` so it reads the `xschemrc` there.
 
 ```bash
+cd schematics
 xschem ppg_top.sch
 ```
 
@@ -75,39 +91,45 @@ Press `e` on a block to go into it and `Ctrl+e` to go back.
 
 ## Simulate
 
-Replace `/PATH/TO` in `sim/tb_heartbeat.spice` with your PDK path, then:
+Replace `/PATH/TO` in `simulation/tb_heartbeat.spice` with your PDK path, then:
 
 ```bash
-cd sim
+cd simulation
 ngspice tb_heartbeat.spice
 ```
 
 - Keep `method=gear`. The `xhigh_po` resistor model can diverge with trapezoidal integration.
 - Use a 250 ms lockout when counting beats.
-- To regenerate `ppg_top.spice` from xschem, turn on Options > "LVS netlist: Top level is a .subckt".
+- To regenerate `simulation/ppg_top.spice` from xschem, turn on Options > "LVS netlist: Top level is a .subckt".
 
 ## Layout
 
 GDS files: [ppg_chip.gds](layout/gds/ppg_chip.gds) (with pads) and [ppg_top.gds](layout/gds/ppg_top.gds) (core only).
 
 ```bash
-cd layout/mag
-magic -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc ppg_chip
+cd layout/magic
+magic ppg_chip
 ```
 
 Rebuild the layout and rerun DRC and LVS:
 
 ```bash
-layout/gen/flow_chip.sh
+layout/scripts/flow_chip.sh
 ```
 
 ## Folders
 
-| Path | Contents |
-|---|---|
-| `*.sch`, `*.sym` | xschem schematics and symbols |
-| `sim/` | Netlist and heartbeat testbench |
-| `png/` | Schematic and layout images |
-| `layout/mag/`, `layout/gds/` | Magic cells, GDS |
-| `layout/gen/` | Python layout generator |
-| `layout/lvs/` | Extracted netlists, DRC and LVS logs |
+```
+schematics/            xschem schematics (.sch), symbols (.sym), xschemrc
+simulation/            netlist and heartbeat testbench
+layout/
+  magic/               Magic cells, one folder per block (bias/, comp/, ... pads/, top/)
+  gds/                 GDS files
+  oasis/               same layouts as compact OASIS, used by the browser viewers
+  scripts/             layout generator, DRC, extraction and LVS scripts
+  verification/        logs/ and netlists/
+floorplan/             floorplan image, Excel workbook, drawing script
+docs/                  schematics PDF and images
+```
+
+`.sch` and `.sym` files stay together because xschem looks for a block's schematic next to its symbol.
