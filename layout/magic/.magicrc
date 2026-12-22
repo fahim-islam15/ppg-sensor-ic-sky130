@@ -1,0 +1,8 @@
+# sky130A setup + block folders, so "load bias" works from here
+if {![info exists env(PDK_ROOT)] || $env(PDK_ROOT) eq {}} {
+    set env(PDK_ROOT) /usr/local/share/pdk
+}
+source $env(PDK_ROOT)/sky130A/libs.tech/magic/sky130A.magicrc
+foreach d {top pads bias comp fcota inv leddrv photo ppgbuf pres prrep stage1 stage2 tg vref} {
+    addpath $d
+}

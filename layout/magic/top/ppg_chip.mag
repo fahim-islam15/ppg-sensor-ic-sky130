@@ -605,87 +605,87 @@ rect 73800 7800 74200 8200
 rect 113800 7800 114200 8200
 rect 153800 7800 154200 8200
 rect 193800 7800 194200 8200
-use pad_sig_15  pad_sig_15_0
+use pad_sig_15  pad_sig_15_0  ../pads
 timestamp 1797330410
 transform 1 0 64000 0 1 0
 box 2000 0 18000 24000
-use pad_sig_15  pad_sig_15_1
+use pad_sig_15  pad_sig_15_1  ../pads
 timestamp 1797330410
 transform 1 0 104000 0 1 0
 box 2000 0 18000 24000
-use pad_sig_15  pad_sig_15_2
+use pad_sig_15  pad_sig_15_2  ../pads
 timestamp 1797330410
 transform 1 0 144000 0 1 0
 box 2000 0 18000 24000
-use pad_sig_15  pad_sig_15_3
+use pad_sig_15  pad_sig_15_3  ../pads
 timestamp 1797330410
 transform 1 0 184000 0 1 0
 box 2000 0 18000 24000
-use pad_sig_15_r1  pad_sig_15_r1_0
+use pad_sig_15_r1  pad_sig_15_r1_0  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 64000
 box 0 2000 24000 18000
-use pad_sig_15_r1  pad_sig_15_r1_1
+use pad_sig_15_r1  pad_sig_15_r1_1  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 44000
 box 0 2000 24000 18000
-use pad_sig_15_r1  pad_sig_15_r1_2
+use pad_sig_15_r1  pad_sig_15_r1_2  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 24000
 box 0 2000 24000 18000
-use pad_sig_15_r2  pad_sig_15_r2_0
+use pad_sig_15_r2  pad_sig_15_r2_0  ../pads
 timestamp 1797330410
 transform 1 0 44000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_1
+use pad_sig_15_r2  pad_sig_15_r2_1  ../pads
 timestamp 1797330410
 transform 1 0 64000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_2
+use pad_sig_15_r2  pad_sig_15_r2_2  ../pads
 timestamp 1797330410
 transform 1 0 84000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_3
+use pad_sig_15_r2  pad_sig_15_r2_3  ../pads
 timestamp 1797330410
 transform 1 0 104000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_4
+use pad_sig_15_r2  pad_sig_15_r2_4  ../pads
 timestamp 1797330410
 transform 1 0 124000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_5
+use pad_sig_15_r2  pad_sig_15_r2_5  ../pads
 timestamp 1797330410
 transform 1 0 144000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r2  pad_sig_15_r2_6
+use pad_sig_15_r2  pad_sig_15_r2_6  ../pads
 timestamp 1797330410
 transform 1 0 164000 0 1 184000
 box 2000 0 18000 24000
-use pad_sig_15_r3  pad_sig_15_r3_0
+use pad_sig_15_r3  pad_sig_15_r3_0  ../pads
 timestamp 1797330410
 transform 1 0 0 0 1 144000
 box 0 2000 24000 18000
-use pad_sig_15_r3  pad_sig_15_r3_1
+use pad_sig_15_r3  pad_sig_15_r3_1  ../pads
 timestamp 1797330410
 transform 1 0 0 0 1 124000
 box 0 2000 24000 18000
-use pad_sig_15_r3  pad_sig_15_r3_2
+use pad_sig_15_r3  pad_sig_15_r3_2  ../pads
 timestamp 1797330410
 transform 1 0 0 0 1 84000
 box 0 2000 24000 18000
-use pad_sig_15_r3  pad_sig_15_r3_3
+use pad_sig_15_r3  pad_sig_15_r3_3  ../pads
 timestamp 1797330410
 transform 1 0 0 0 1 64000
 box 0 2000 24000 18000
-use pad_sign_100_r1  pad_sign_100_r1_0
+use pad_sign_100_r1  pad_sign_100_r1_0  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 84000
 box 0 2000 24000 18000
-use pad_vdda_40_r1  pad_vdda_40_r1_0
+use pad_vdda_40_r1  pad_vdda_40_r1_0  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 124000
 box 0 2000 24000 18000
-use pad_vssa_100_r1  pad_vssa_100_r1_0
+use pad_vssa_100_r1  pad_vssa_100_r1_0  ../pads
 timestamp 1797330410
 transform 1 0 224000 0 1 104000
 box 0 2000 24000 18000

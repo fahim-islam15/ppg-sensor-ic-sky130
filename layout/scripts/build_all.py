@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the sky130A magic layout of ppg_top from sim/ppg_top.spice."""
+"""Generate the sky130A magic layout of ppg_top from simulation/ppg_top.spice."""
 import math
 import os
 import sys
@@ -11,7 +11,7 @@ from netlist import parse                # noqa: E402
 import prim                              # noqa: E402
 import block                             # noqa: E402
 
-NETLIST = os.path.join(HERE, '..', '..', 'sim', 'ppg_top.spice')
+NETLIST = os.path.join(HERE, '..', '..', 'simulation', 'ppg_top.spice')
 
 # m2 track / m3 spine widths (nm). The LED current (up to 9 mA) flows
 # led_k -> XOC -> dk -> XO* -> vss, so those nets are wide.

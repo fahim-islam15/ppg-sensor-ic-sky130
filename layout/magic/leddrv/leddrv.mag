@@ -7848,19 +7848,19 @@ use leddrv_res  leddrv_res_0
 timestamp 1797330408
 transform 1 0 20880 0 1 40
 box 0 0 260 1597
-use tg  tg_0
+use tg  tg_0  ../tg
 timestamp 1797330407
 transform 1 0 9332 0 1 0
 box 0 0 2227 3644
-use tg  tg_1
+use tg  tg_1  ../tg
 timestamp 1797330407
 transform 1 0 11958 0 1 0
 box 0 0 2227 3644
-use tg  tg_2
+use tg  tg_2  ../tg
 timestamp 1797330407
 transform 1 0 14584 0 1 0
 box 0 0 2227 3644
-use tg  tg_3
+use tg  tg_3  ../tg
 timestamp 1797330407
 transform 1 0 17210 0 1 0
 box 0 0 2227 3644

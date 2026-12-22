@@ -50,7 +50,7 @@ def main():
     chip = build_chip('ppg_chip', core, SIDES, WIDTHS)
     lib.add(chip)
     lib.write(os.path.join(HERE, 'build.tcl'))
-    write_reference(os.path.join(HERE, '..', 'lvs', 'ppg_chip_ref.spice'), subs['ppg_top']['pins'])
+    write_reference(os.path.join(HERE, '..', 'verification', 'netlists', 'ppg_chip_ref.spice'), subs['ppg_top']['pins'])
     b = chip.bbox
     print(f"ppg_chip {(b[2]-b[0])/1000:.1f} x {(b[3]-b[1])/1000:.1f} um, "
           f"route conflicts: {chip.n_conflicts}")

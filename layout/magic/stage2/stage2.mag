@@ -852,11 +852,11 @@ rect 50379 34168 50461 34181
 rect 50379 34104 50392 34168
 rect 50448 34104 50461 34168
 rect 50379 34091 50461 34104
-use fcota  fcota_0
+use fcota  fcota_0  ../fcota
 timestamp 1797330408
 transform 1 0 0 0 1 0
 box 0 0 23385 33796
-use pres  pres_0
+use pres  pres_0  ../pres
 timestamp 1797330408
 transform 1 0 24864 0 1 35756
 box 0 0 21897 3364
@@ -900,19 +900,19 @@ use stage2_z3  stage2_z3_0
 timestamp 1797330408
 transform 1 0 10142 0 1 47376
 box 0 -180 534 264
-use tg  tg_0
+use tg  tg_0  ../tg
 timestamp 1797330407
 transform 1 0 14360 0 1 35756
 box 0 0 2227 3644
-use tg  tg_1
+use tg  tg_1  ../tg
 timestamp 1797330407
 transform 1 0 16986 0 1 35756
 box 0 0 2227 3644
-use tg  tg_2
+use tg  tg_2  ../tg
 timestamp 1797330407
 transform 1 0 19612 0 1 35756
 box 0 0 2227 3644
-use tg  tg_3
+use tg  tg_3  ../tg
 timestamp 1797330407
 transform 1 0 22238 0 1 35756
 box 0 0 2227 3644

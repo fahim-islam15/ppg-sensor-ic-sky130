@@ -1,13 +1,13 @@
 # Export DEF + LEF from Magic for make_floorplan_xlsx.py
 #
-#   cd layout/mag
-#   magic -dnull -noconsole -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc ../gen/export_def.tcl
+#   cd layout/magic
+#   magic -dnull -noconsole -rcfile .magicrc ../scripts/export_def.tcl
 #
 # Writes into layout/def/:
 #   ppg_chip.def   top level (pads + ppg_top_0)
 #   ppg_top.def    the core, one level down (bias, vref, fcota, ...), used with --expand
 #   *.lef          one abstract per subcell (gives each instance its SIZE)
-# Nothing in layout/mag is modified or saved.
+# Nothing in layout/magic is modified or saved.
 
 set outdir [file normalize [file join [pwd] .. def]]
 file mkdir $outdir

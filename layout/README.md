@@ -1,21 +1,21 @@
 # ppg_top layout (magic, sky130A)
 
-Generated layout of the PPG sensor IC from `../sim/ppg_top.spice`.
+Generated layout of the PPG sensor IC from `../simulation/ppg_top.spice`.
 
 | cell       | size            | DRC (magic drc(full)) | LVS                         |
 |------------|-----------------|-----------------------|-----------------------------|
-| `ppg_top`  | ~787 x 583 um   | 0 errors              | MATCH vs `sim/ppg_top.spice` |
-| `ppg_chip` | 1240 x 1040 um  | 0 errors              | MATCH vs `lvs/ppg_chip_ref.spice` |
+| `ppg_top`  | ~787 x 583 um   | 0 errors              | MATCH vs `simulation/ppg_top.spice` |
+| `ppg_chip` | 1240 x 1040 um  | 0 errors              | MATCH vs `verification/netlists/ppg_chip_ref.spice` |
 
 ## Regenerate
 
-    gen/flow_chip.sh        # core + pad ring: build, DRC, extract, LVS (~1 min)
-    gen/flow.sh ppg_top     # core or any block only (e.g. gen/flow.sh fcota)
+    scripts/flow_chip.sh        # core + pad ring: build, DRC, extract, LVS (~1 min)
+    scripts/flow.sh ppg_top     # core or any block only (e.g. scripts/flow.sh fcota)
 
-Open: `cd mag && magic -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc ppg_chip`
+Open: `cd magic && magic ppg_chip`. The `.magicrc` in that folder loads sky130A and finds every block folder. Set `PDK_ROOT` if the PDK is not in `/usr/local/share/pdk`.
 GDS: `gds/ppg_chip.gds`, `gds/ppg_top.gds`.
 
-## How it is built (gen/)
+## How it is built (scripts/)
 
 - `prim.py`: device macros. These are multi-finger MOS (01v8, lvt, g5v0d10v5) with a tap ring for the latch-up rules, xhigh_po 0.35 resistor arrays (serpentine segments in series), and MIM cap arrays of 10x10 um units. Every terminal is a vertical m1 strip on the macro's top edge.
 - `block.py`: places macros in rows. Each row has a channel of m2 tracks above it, one per net. Nets shared between rows, and block ports, use m3 "spines" on the right of the block. A block's ports are m3 pins on its top edge, so the blocks nest the same way (fcota inside stage1/stage2, tg, pres, inv, ...).

@@ -6,7 +6,7 @@ subcells by origin and saves <name>.mag.
 """
 import os
 
-MAG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'mag')
+MAG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'magic')
 
 
 def um(v):

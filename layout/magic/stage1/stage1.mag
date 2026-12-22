@@ -277,11 +277,11 @@ rect 48423 34168 48505 34181
 rect 48423 34104 48436 34168
 rect 48492 34104 48505 34168
 rect 48423 34091 48505 34104
-use fcota  fcota_0
+use fcota  fcota_0  ../fcota
 timestamp 1797330408
 transform 1 0 0 0 1 0
 box 0 0 23385 33796
-use pres  pres_0
+use pres  pres_0  ../pres
 timestamp 1797330408
 transform 1 0 18380 0 1 35756
 box 0 0 21897 3364
