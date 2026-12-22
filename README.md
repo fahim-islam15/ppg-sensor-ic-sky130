@@ -80,11 +80,11 @@ All schematics are also in [PPG_IC_schematics.pdf](docs/PPG_IC_schematics.pdf).
 
 ## Open the schematics
 
-Needs xschem and the sky130A PDK. The default PDK location is `/usr/local/share/pdk`. Set `PDK_ROOT` if yours is elsewhere. Start xschem from `schematics/` so it reads the `xschemrc` there.
+Needs xschem and the sky130A PDK. Point xschem at the PDK's own setup file, then open the top level:
 
 ```bash
 cd schematics
-xschem ppg_top.sch
+xschem --rcfile $PDK_ROOT/sky130A/libs.tech/xschem/xschemrc ppg_top.sch
 ```
 
 Press `e` on a block to go into it and `Ctrl+e` to go back.
@@ -120,7 +120,7 @@ layout/scripts/flow_chip.sh
 ## Folders
 
 ```
-schematics/            xschem schematics (.sch), symbols (.sym), xschemrc
+schematics/            xschem schematics (.sch) and symbols (.sym)
 simulation/            netlist and heartbeat testbench
 layout/
   magic/               Magic cells, one folder per block (bias/, comp/, ... pads/, top/)
